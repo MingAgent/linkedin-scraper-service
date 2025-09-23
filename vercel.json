@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "functions": {
+    "linkedin-scraper.js": {
+      "runtime": "@vercel/node"
+    }
+  },
+  "routes": [
+    {
+      "src": "/health",
+      "dest": "/linkedin-scraper.js"
+    },
+    {
+      "src": "/scrape-linkedin",
+      "dest": "/linkedin-scraper.js"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/linkedin-scraper.js"
+    }
+  ]
+}
